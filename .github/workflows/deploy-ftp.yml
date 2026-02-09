@@ -3,11 +3,15 @@ name: Build and Deploy (FTP)
 on:
   push:
     branches: [ main ]
+  pull_request:
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    environment: production
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -34,3 +38,4 @@ jobs:
           server-dir: ${{ secrets.FTP_REMOTE_PATH }}
           protocol: ftp
           security: strict
+          dry-run: ${{ github.event_name == 'pull_request' }}
