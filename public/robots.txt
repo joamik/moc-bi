@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: 
+Sitemap: https://moc-bi.pl/sitemap.xml
