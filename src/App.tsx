@@ -975,10 +975,10 @@ function About() {
                     Maciej Mikołajczyk
                   </strong>
                   . Pomagam firmom uporządkować procesy,
-                  zrozumieć dane i\u00a0wdrożyć rozwiązania, które
+                  zrozumieć dane i wdrożyć rozwiązania, które
                   zmieniają wyniki. Łączę{" "}
                   <strong style={{ fontWeight: 700 }}>
-                    doświadczenie sprzedażowe, operacyjne i\u00a0
+                    doświadczenie sprzedażowe, operacyjne i 
                     technologiczne
                   </strong>
                   .
@@ -1016,7 +1016,7 @@ function About() {
                   }}
                 >
                   Przez lata odpowiadałem za sprzedaż, operacje
-                  i\u00a0rozwój biznesu w\u00a0organizacji <strong style={{ fontWeight: 700 }}>
+                  i rozwój biznesu w organizacji <strong style={{ fontWeight: 700 }}>
                   o rocznych
                   przychodach przekraczających 200 mln zł
                   </strong>.
@@ -1033,22 +1033,22 @@ function About() {
                     color: "#272d4e",
                   }}
                 >
-                  Optymalizowałem procesy sprzedażowe i\u00a0
+                  Optymalizowałem procesy sprzedażowe i 
                   operacyjne, obniżając koszty, {" "}
                   <strong style={{ fontWeight: 700 }}>
                   skracając czas analizy danych
-                  i\u00a0zwiększając efektywność zespołów
-                  </strong>. Współpracowałem z\u00a0działami IT,
-                  marketingu, logistyki i\u00a0finansów.
+                  i zwiększając efektywność zespołów
+                  </strong>. Współpracowałem z działami IT,
+                  marketingu, logistyki i finansów.
                 </p>
               </div>
 
               {/* Bullets — desktop only (dark) */}
               <div className="hidden md:flex flex-col gap-[16px] mt-auto">
                 {[
-                  "Analiza danych i\u00a0raportowanie",
-                  "Rozwój sprzedaży i\u00a0e\u2011commerce",
-                  "Optymalizacja procesów i\u00a0operacji",
+                  "Analiza danych i raportowanie",
+                  "Rozwój sprzedaży i e\u2011commerce",
+                  "Optymalizacja procesów i operacji",
                 ].map((text) => (
                   <FeatureItem
                     key={text}
