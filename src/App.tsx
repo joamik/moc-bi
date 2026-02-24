@@ -526,9 +526,9 @@ function Hero() {
               marginBottom: 24,
             }}
           >
-            Dane napędzają
+            Moc Twojego biznesu
             <br />
-            Twój biznes
+            tkwi w danych
           </motion.h1>
 
           {/* Sub */}
@@ -549,8 +549,8 @@ function Hero() {
               marginBottom: 48,
             }}
           >
-            Łączę sprzedaż, technologię i dane, aby zwiększać
-            przychody i poprawiać konwersję.
+            Pomagam firmom uporządkować dane i procesy,
+            dzięki czemu mogą skupić się na wynikach.
           </motion.p>
 
           {/* CTA */}
@@ -743,18 +743,18 @@ const services = [
   {
     title: "Analiza danych i raportowanie",
     description:
-      "Rozwijaj swój biznes gracias strategiom opartym na danych i dopasowanym do Twoich potrzeb.",
+      "Zmieniam dane w konkretne działania dzięki raportom i modelom danych.",
     features: [
       "Projektowanie modeli danych i KPI",
       "Power BI, Excel (VBA, Power Query)",
       "Raporty zarządcze i analizy operacyjne",
-      "Uporządkowanie źródeł danych i logiki",
+      "Uporządkowanie źródeł danych i logiki biznesowej",
     ],
   },
   {
-    title: "Optymalizacja procesów operacyjnych",
+    title: "Optymalizacja procesów i operacji",
     description:
-      "Oszczędzaj czas i zwiększ efektywność gracias usprawnieniu procesów.",
+      "Usprawniam procesy, żeby firmy mogły działać szybciej i efektywniej.",
     features: [
       "Mapowanie procesów i identyfikacja wąskich gardeł",
       "Usprawnienia operacyjne i standaryzacja",
@@ -765,10 +765,10 @@ const services = [
   {
     title: "Rozwój sprzedaży i e‑commerce",
     description:
-      "Inwestuj w umiejętności zespołu w zakresie analityki, automatyzacji i nowoczesnych narzędzi.",
+      "Pomagam rozwijać sprzedaż, optymalizować oferty i wdrażać rozwiązania e‑commerce.",
     features: [
       "Strategia i rozwój sprzedaży B2B/B2C",
-      "Optymalizacja lejka sprzedażowego",
+      "Optymalizacja lejka sprzedażowego i oferty polityki handlowej",
       "Rozwój e‑commerce i marketplace",
       "Narzędzia wspierające sprzedaż i obsługę klienta",
     ],
@@ -884,7 +884,7 @@ function About() {
               }}
             >
               Pomagam firmom uporządkować procesy i wdrożyć
-              rozwiązania, które poprawiają wyniki.
+              rozwiązania, które zmieniają wyniki.
             </p>
           </div>
         </FadeIn>
@@ -950,7 +950,7 @@ function About() {
                     textTransform: "uppercase",
                   }}
                 >
-                  Consultant
+                  Konsultant
                 </div>
               </div>
             </div>
@@ -976,7 +976,7 @@ function About() {
                   </strong>
                   . Pomagam firmom uporządkować procesy,
                   zrozumieć dane i wdrożyć rozwiązania, które
-                  poprawiają wyniki. Łączę{" "}
+                  zmieniają wyniki. Łączę{" "}
                   <strong style={{ fontWeight: 700 }}>
                     doświadczenie sprzedażowe, operacyjne i
                     technologiczne
@@ -1016,8 +1016,10 @@ function About() {
                   }}
                 >
                   Przez lata odpowiadałem za sprzedaż, operacje
-                  i rozwój biznesu w organizacji o rocznych
-                  przychodach przekraczających 200 mln zł.
+                  i rozwój biznesu w organizacji <strong style={{ fontWeight: 700 }}>
+                  o rocznych
+                  przychodach przekraczających 200 mln zł
+                  </strong>.
                   Zarządzałem zespołami sprzedażowymi, wdrażałem
                   nowe modele dystrybucji i rozwijałem sprzedaż
                   detaliczną, B2C i B2B.
@@ -1032,9 +1034,11 @@ function About() {
                   }}
                 >
                   Optymalizowałem procesy sprzedażowe i
-                  operacyjne, obniżając koszty, skracając czas
-                  analizy danych i zwiększając efektywność
-                  zespołów. Współpracowałem z działami IT,
+                  operacyjne, obniżając koszty, {" "}
+                  <strong style={{ fontWeight: 700 }}>
+                  skracając czas analizy danych
+                  i zwiększając efektywność zespołów
+                  </strong>. Współpracowałem z działami IT,
                   marketingu, logistyki i finansów.
                 </p>
               </div>
@@ -1044,7 +1048,7 @@ function About() {
                 {[
                   "Analiza danych i raportowanie",
                   "Rozwój sprzedaży i e\u2011commerce",
-                  "Optymalizacja procesów operacyjnych",
+                  "Optymalizacja procesów i operacji",
                 ].map((text) => (
                   <FeatureItem
                     key={text}
