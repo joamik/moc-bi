@@ -92,18 +92,28 @@
 
       .cookie-content {
         display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
         gap: 15px;
+        align-items: center;
       }
 
-      .cookie-content > h2,
+      .cookie-content > h2 {
+        width: 100%;
+        flex: 0 0 auto;
+      }
+
       .cookie-content > p {
+        width: 100%;
         flex: 0 0 auto;
       }
 
       .cookie-content > button {
         flex: 1;
         min-width: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 44px;
       }
 
       .cookie-settings.hidden {
