@@ -528,7 +528,7 @@ function Hero() {
           >
             Moc Twojego biznesu
             <br />
-            tkwi w danych
+            tkwi w danych
           </motion.h1>
 
           {/* Sub */}
@@ -549,7 +549,7 @@ function Hero() {
               marginBottom: 48,
             }}
           >
-            Pomagam firmom uporządkować dane i procesy,
+            Pomagam firmom uporządkować dane i procesy,
             dzięki czemu mogą skupić się na wynikach.
           </motion.p>
 
@@ -741,36 +741,36 @@ function ImageTile({
 // ─── SERVICES SECTION ─────────────────────────────────────────────────────────
 const services = [
   {
-    title: "Analiza danych i raportowanie",
+    title: "Analiza danych i raportowanie",
     description:
-      "Zmieniam dane w konkretne działania dzięki raportom i modelom danych.",
+      "Zmieniam dane w konkretne działania dzięki raportom i modelom danych.",
     features: [
-      "Projektowanie modeli danych i KPI",
+      "Projektowanie modeli danych i KPI",
       "Power BI, Excel (VBA, Power Query)",
-      "Raporty zarządcze i analizy operacyjne",
-      "Uporządkowanie źródeł danych i logiki biznesowej",
+      "Raporty zarządcze i analizy operacyjne",
+      "Uporządkowanie źródeł danych i logiki biznesowej",
     ],
   },
   {
-    title: "Optymalizacja procesów i operacji",
+    title: "Optymalizacja procesów i operacji",
     description:
-      "Usprawniam procesy, żeby firmy mogły działać szybciej i efektywniej.",
+      "Usprawniam procesy, żeby firmy mogły działać szybciej i efektywniej.",
     features: [
-      "Mapowanie procesów i identyfikacja wąskich gardeł",
-      "Usprawnienia operacyjne i standaryzacja",
+      "Mapowanie procesów i identyfikacja wąskich gardeł",
+      "Usprawnienia operacyjne i standaryzacja",
       "Automatyzacja powtarzalnych zadań",
       "Współpraca między działami (IT, sprzedaż, finanse)",
     ],
   },
   {
-    title: "Rozwój sprzedaży i e‑commerce",
+    title: "Rozwój sprzedaży i e‑commerce",
     description:
-      "Pomagam rozwijać sprzedaż, optymalizować oferty i wdrażać rozwiązania e‑commerce.",
+      "Pomagam rozwijać sprzedaż, optymalizować oferty i wdrażać rozwiązania e‑commerce.",
     features: [
-      "Strategia i rozwój sprzedaży B2B/B2C",
-      "Optymalizacja lejka sprzedażowego i oferty polityki handlowej",
-      "Rozwój e‑commerce i marketplace",
-      "Narzędzia wspierające sprzedaż i obsługę klienta",
+      "Strategia i rozwój sprzedaży B2B/B2C",
+      "Optymalizacja lejka sprzedażowego i oferty polityki handlowej",
+      "Rozwój e‑commerce i marketplace",
+      "Narzędzia wspierające sprzedaż i obsługę klienta",
     ],
   },
 ];
@@ -785,8 +785,8 @@ function Services() {
       <div className="w-full max-w-[1280px] mx-auto px-6 md:px-10">
         {/* Header */}
         <SectionHeader
-          title="Jak mogę Ci pomóc"
-          subtitle="Łączę sprzedaż, technologię i dane, aby zwiększać przychody i poprawiać konwersję."
+          title="Jak mogę Ci pomóc"
+          subtitle="Łączę sprzedaż, technologię i dane, aby zwiększać przychody i poprawiać konwersję."
         />
 
         {/* Mobile: single column */}
@@ -883,7 +883,7 @@ function About() {
                 color: "#474c69",
               }}
             >
-              Pomagam firmom uporządkować procesy i wdrożyć
+              Pomagam firmom uporządkować procesy i wdrożyć
               rozwiązania, które zmieniają wyniki.
             </p>
           </div>
@@ -970,15 +970,15 @@ function About() {
                     color: "#272d4e",
                   }}
                 >
-                  Nazywam się{" "}
+                  Nazwa się{" "}
                   <strong style={{ fontWeight: 700 }}>
                     Maciej Mikołajczyk
                   </strong>
                   . Pomagam firmom uporządkować procesy,
-                  zrozumieć dane i wdrożyć rozwiązania, które
+                  zrozumieć dane i\u00a0wdrożyć rozwiązania, które
                   zmieniają wyniki. Łączę{" "}
                   <strong style={{ fontWeight: 700 }}>
-                    doświadczenie sprzedażowe, operacyjne i
+                    doświadczenie sprzedażowe, operacyjne i\u00a0
                     technologiczne
                   </strong>
                   .
@@ -991,17 +991,17 @@ function About() {
                     color: "#272d4e",
                   }}
                 >
-                  W pracy stawiam na{" "}
+                  W pracy stawiam na{" "}
                   <strong style={{ fontWeight: 700 }}>
-                    prostotę i skuteczność
+                    prostotę i skuteczność
                   </strong>
                   . Projektuję rozwiązania, które są zrozumiałe
-                  dla zespołów i wspierają codzienną pracę. Od
-                  raportów i modeli analitycznych, przez
+                  dla zespołów i wspierają codzienną pracę. Od
+                  raportów i modeli analitycznych, przez
                   automatyzację powtarzalnych zadań, po
                   uporządkowane procesy, które pozwalają firmie{" "}
                   <strong style={{ fontWeight: 700 }}>
-                    działać szybciej i bardziej przewidywalnie
+                    działać szybciej i bardziej przewidywalnie
                   </strong>
                   .
                 </p>
@@ -1016,7 +1016,7 @@ function About() {
                   }}
                 >
                   Przez lata odpowiadałem za sprzedaż, operacje
-                  i rozwój biznesu w organizacji <strong style={{ fontWeight: 700 }}>
+                  i\u00a0rozwój biznesu w\u00a0organizacji <strong style={{ fontWeight: 700 }}>
                   o rocznych
                   przychodach przekraczających 200 mln zł
                   </strong>.
@@ -1033,22 +1033,22 @@ function About() {
                     color: "#272d4e",
                   }}
                 >
-                  Optymalizowałem procesy sprzedażowe i
+                  Optymalizowałem procesy sprzedażowe i\u00a0
                   operacyjne, obniżając koszty, {" "}
                   <strong style={{ fontWeight: 700 }}>
                   skracając czas analizy danych
-                  i zwiększając efektywność zespołów
-                  </strong>. Współpracowałem z działami IT,
-                  marketingu, logistyki i finansów.
+                  i\u00a0zwiększając efektywność zespołów
+                  </strong>. Współpracowałem z\u00a0działami IT,
+                  marketingu, logistyki i\u00a0finansów.
                 </p>
               </div>
 
               {/* Bullets — desktop only (dark) */}
               <div className="hidden md:flex flex-col gap-[16px] mt-auto">
                 {[
-                  "Analiza danych i raportowanie",
-                  "Rozwój sprzedaży i e\u2011commerce",
-                  "Optymalizacja procesów i operacji",
+                  "Analiza danych i\u00a0raportowanie",
+                  "Rozwój sprzedaży i\u00a0e\u2011commerce",
+                  "Optymalizacja procesów i\u00a0operacji",
                 ].map((text) => (
                   <FeatureItem
                     key={text}
