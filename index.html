@@ -3,10 +3,259 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>moc-bi</title>
+    <title>Moc BI</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M7S4QBG5');</script>
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "vlbmtoajrc");
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKL246DC3L"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QKL246DC3L');
+    </script>
   </head>
   <body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M7S4QBG5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+      <div class="cookie-content">
+        <h2>Dbamy o Twoją prywatność</h2>
+        <p>Używamy plików cookies, aby zapewnić prawidłowe działanie strony, analizować ruch i prowadzić marketing własnych usług. Możesz zarządzać swoimi preferencjami.</p>
+        <button id="cookie-settings-btn">Ustawienia szczegółowe</button>
+        <button id="cookie-accept-all">Akceptuję wszystkie</button>
+        <button id="cookie-reject-all">Odrzucam wszystkie</button>
+      </div>
+
+      <div id="cookie-settings" class="cookie-settings hidden">
+        <h3>Ustawienia cookies</h3>
+        <label>
+          <input type="checkbox" checked disabled>
+          Niezbędne – zawsze aktywne
+        </label>
+        <label>
+          <input type="checkbox" id="cookie-analytics">
+          Analityczne
+        </label>
+        <label>
+          <input type="checkbox" id="cookie-functional">
+          Funkcjonalne
+        </label>
+        <label>
+          <input type="checkbox" id="cookie-marketing">
+          Marketingowe
+        </label>
+        <button id="cookie-save">Zapisz moje wybory</button>
+      </div>
+    </div>
+
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Cookie Banner Styles -->
+    <style>
+      .cookie-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 20px;
+        border-top: 2px solid #e5e5e5;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 99999;
+        font-family: "Inter", sans-serif;
+      }
+
+      .cookie-banner h2 {
+        margin: 0 0 10px 0;
+        font-size: 18px;
+        color: #272d4e;
+      }
+
+      .cookie-banner p {
+        margin: 0 0 15px 0;
+        font-size: 14px;
+        color: #474c69;
+        line-height: 1.5;
+      }
+
+      .cookie-content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+      }
+
+      .cookie-content > h2 {
+        width: 100%;
+        flex: 0 0 auto;
+      }
+
+      .cookie-content > p {
+        width: 100%;
+        flex: 0 0 auto;
+      }
+
+      .cookie-content > button {
+        flex: 1;
+        min-width: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 44px;
+      }
+
+      .cookie-settings.hidden {
+        display: none;
+      }
+
+      .cookie-content button,
+      .cookie-settings button {
+        padding: 10px 15px;
+        border: none;
+        cursor: pointer;
+        border-radius: 20px;
+        font-size: 14px;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+      }
+
+      #cookie-settings-btn {
+        background: transparent;
+        color: #272d4e;
+        border: 1px solid #272d4e;
+      }
+
+      #cookie-settings-btn:hover {
+        background: #f9fafb;
+      }
+
+      #cookie-accept-all {
+        background: #272d4e;
+        color: white;
+      }
+
+      #cookie-accept-all:hover {
+        background: #474c69;
+      }
+
+      #cookie-reject-all {
+        background: #e5e5e5;
+        color: #272d4e;
+      }
+
+      #cookie-reject-all:hover {
+        background: #d5d5d5;
+      }
+
+      .cookie-settings {
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #e5e5e5;
+      }
+
+      .cookie-settings h3 {
+        margin: 0 0 15px 0;
+        font-size: 16px;
+        color: #272d4e;
+      }
+
+      .cookie-settings label {
+        display: block;
+        margin: 12px 0;
+        font-size: 14px;
+        color: #474c69;
+        cursor: pointer;
+      }
+
+      .cookie-settings input[type="checkbox"] {
+        margin-right: 10px;
+      }
+
+      #cookie-save {
+        background: #272d4e;
+        color: white;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      #cookie-save:hover {
+        background: #474c69;
+      }
+
+      @media (max-width: 600px) {
+        .cookie-content {
+          flex-direction: column;
+        }
+
+        .cookie-content > button {
+          width: 100%;
+        }
+      }
+    </style>
+
+    <!-- Cookie Banner Script -->
+    <script>
+      document.getElementById("cookie-settings-btn").onclick = () => {
+        document.getElementById("cookie-settings").classList.toggle("hidden");
+      };
+
+      document.getElementById("cookie-accept-all").onclick = () => {
+        setConsent(true, true, true);
+      };
+
+      document.getElementById("cookie-reject-all").onclick = () => {
+        setConsent(false, false, false);
+      };
+
+      document.getElementById("cookie-save").onclick = () => {
+        setConsent(
+          document.getElementById("cookie-analytics").checked,
+          document.getElementById("cookie-functional").checked,
+          document.getElementById("cookie-marketing").checked
+        );
+      };
+
+      function setConsent(analytics, functional, marketing) {
+        // Google Consent Mode v2
+        if (window.gtag) {
+          gtag('consent', 'update', {
+            'analytics_storage': analytics ? 'granted' : 'denied',
+            'functionality_storage': functional ? 'granted' : 'denied',
+            'ad_storage': marketing ? 'granted' : 'denied',
+            'ad_user_data': marketing ? 'granted' : 'denied',
+            'ad_personalization': marketing ? 'granted' : 'denied'
+          });
+        }
+
+        localStorage.setItem("mocbi-consent", JSON.stringify({
+          analytics,
+          functional,
+          marketing
+        }));
+
+        document.getElementById("cookie-banner").style.display = "none";
+      }
+
+      // Auto-hide if already accepted
+      if (localStorage.getItem("mocbi-consent")) {
+        document.getElementById("cookie-banner").style.display = "none";
+      }
+    </script>
   </body>
 </html>
