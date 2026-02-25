@@ -970,7 +970,7 @@ function About() {
                     color: "#272d4e",
                   }}
                 >
-                  Nazwa się{" "}
+                  Nazywam się{" "}
                   <strong style={{ fontWeight: 700 }}>
                     Maciej Mikołajczyk
                   </strong>
