@@ -1183,7 +1183,7 @@ function Footer() {
               Obserwuj
             </p>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/maciej-mikolajczyk"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-col gap-[2px] items-start w-fit"
