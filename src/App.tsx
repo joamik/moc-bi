@@ -1230,7 +1230,7 @@ function Footer() {
         <div className="flex flex-col gap-[12px] items-start w-full md:gap-[16px]">
           {/* Privacy link — above the line, left-aligned */}
           <a
-            href="/polityka-prywatnosci.pdf"
+            href={`${import.meta.env.BASE_URL}polityka-prywatnosci.pdf`}
             target="_blank"
             rel="noopener noreferrer"
             className="transition-opacity duration-200 hover:opacity-100"
