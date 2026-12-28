@@ -18,7 +18,7 @@ A lightweight React + TypeScript starter for building a website.
 
 Prerequisites:
 
-- Node 18+ and npm
+- Node 24 and npm
 
 Install:
 
@@ -32,33 +32,23 @@ Run development server:
 npm run dev
 ```
 
-Build production server:
+Build the production site:
 
 ```bash
 npm run build
 ```
 
-Preview production build:
+Preview the production build:
 
 ```bash
-npm run preview
+npx vite preview
 ```
-
 
 ## Deployment
 
-This repository includes a GitHub Actions workflow that builds the app and deploys the generated `dist/` folder to an external FTP server: see `.github/workflows/deploy-ftp.yml`.
+`.github/workflows/deploy-pages.yml` builds the site and deploys `dist/` to GitHub Pages. Pull requests to `main` only build; pushes to `main` and manual runs on `main` also deploy. No FTP secrets are needed.
 
-Required repository secrets (set in Settings → Secrets → Actions):
+In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The default project URL is `https://joamik.github.io/moc-bi/`.
 
-- `FTP_SERVER` — hostname or IP of the FTP server
-- `FTP_USERNAME` — FTP account username
-- `FTP_PASSWORD` — FTP account password
-- `FTP_REMOTE_PATH` — remote path to upload the site (e.g. `/public_html`)
-- `FTP_PORT` — (optional) custom FTP port; defaults to 21 if unset
-
-How the workflow runs:
-
-- It triggers on pushes to the `main` branch by default. Update the workflow if you want other branches or tags.
-- The job installs dependencies, runs `npm run build`, then uploads the `dist/` directory to the configured FTP path.
+For `moc-bi.pl`, configure and verify the custom domain in GitHub Pages and update its DNS before switching traffic. See [GitHub's custom domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site). The existing `robots.txt` and sitemap reference `https://moc-bi.pl/`; update them if using a different permanent domain.
 
