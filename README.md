@@ -48,7 +48,7 @@ npx vite preview
 
 `.github/workflows/deploy-pages.yml` builds the site and deploys `dist/` to GitHub Pages. Pull requests to `main` only build; pushes to `main` and manual runs on `main` also deploy. No FTP secrets are needed.
 
-In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The default project URL is `https://joamik.github.io/moc-bi/`.
+In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The default project URL is `https://moc-bi.github.io/moc-bi/`.
 
 For `moc-bi.pl`, configure and verify the custom domain in GitHub Pages and update its DNS before switching traffic. See [GitHub's custom domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site). The existing `robots.txt` and sitemap reference `https://moc-bi.pl/`; update them if using a different permanent domain.
 
